@@ -1,0 +1,3 @@
+<?php
+
+$MESS['EXAMPLE_API_FILTER_FILTER_PLACEHOLDER'] = 'Все';
